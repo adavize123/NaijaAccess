@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:52:09.476Z",
+  "generatedAt": "2026-12-08T14:02:44.600Z",
   "engine": "axe-core 4.10 via @axe-core/playwright",
   "results": [
     {
@@ -7,97 +7,60 @@
       "name": "Guaranty Trust Bank",
       "sector": "banking",
       "url": "https://www.gtbank.com",
-      "scannedAt": "2026-12-07T12:49:22.909Z",
-      "score": 0,
+      "scannedAt": "2026-12-08T14:00:26.459Z",
+      "score": 85,
       "counts": {
-        "critical": 15,
-        "serious": 21,
+        "critical": 0,
+        "serious": 3,
         "moderate": 0,
         "minor": 0
       },
       "violations": [
         {
-          "ruleId": "aria-allowed-attr",
-          "impact": "critical",
-          "help": "Elements must only use supported ARIA attributes",
-          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-allowed-attr?application=playwright",
-          "nodeCount": 12,
-          "wcagTags": [
-            "wcag2a",
-            "wcag412"
-          ],
-          "sample": "<a class=\"dropdown-toggle\" id=\"locale-dropdown\" data-toggle=\"dropdown\" aria-haspopup=\"true\" aria-expanded=\"false\" data-offset=\"0 2\">"
-        },
-        {
-          "ruleId": "aria-required-parent",
-          "impact": "critical",
-          "help": "Certain ARIA roles must be contained by particular parents",
-          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-required-parent?application=playwright",
-          "nodeCount": 2,
-          "wcagTags": [
-            "wcag2a",
-            "wcag131"
-          ],
-          "sample": "<a class=\"nav-link active no-history\" id=\"personal-tab-yu4a00dv_8\" data-toggle=\"tab\" href=\"#personal-yu4a00dv_8\" role=\"tab\" aria-controls=\"personal-yu4a00dv_8\" aria-selected=\"true\""
-        },
-        {
-          "ruleId": "aria-required-children",
-          "impact": "critical",
-          "help": "Certain ARIA roles must contain particular children",
-          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/aria-required-children?application=playwright",
+          "ruleId": "document-title",
+          "impact": "serious",
+          "help": "Documents must have <title> element to aid in navigation",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/document-title?application=playwright",
           "nodeCount": 1,
           "wcagTags": [
             "wcag2a",
-            "wcag131"
+            "wcag242"
           ],
-          "sample": "<ul class=\"nav nav-tabs\" id=\"\" role=\"tablist\">"
+          "sample": "<html style=\"height:100%\">"
         },
         {
-          "ruleId": "link-name",
+          "ruleId": "frame-title",
           "impact": "serious",
-          "help": "Links must have discernible text",
-          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/link-name?application=playwright",
-          "nodeCount": 14,
+          "help": "Frames must have an accessible name",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/frame-title?application=playwright",
+          "nodeCount": 1,
           "wcagTags": [
             "wcag2a",
-            "wcag244",
             "wcag412"
           ],
-          "sample": "<a href=\"#\" class=\"js-search-toggle\">"
+          "sample": "<iframe id=\"main-iframe\" src=\"/_Incapsula_Resource...\" frameborder=\"0\" width=\"100%\" height=\"100%\" marginheight=\"0px\" marginwidth=\"0px\">"
         },
         {
-          "ruleId": "color-contrast",
+          "ruleId": "html-has-lang",
           "impact": "serious",
-          "help": "Elements must meet minimum color contrast ratio thresholds",
-          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/color-contrast?application=playwright",
-          "nodeCount": 5,
-          "wcagTags": [
-            "wcag2aa",
-            "wcag143"
-          ],
-          "sample": "<span class=\"text\">Locate</span>"
-        },
-        {
-          "ruleId": "listitem",
-          "impact": "serious",
-          "help": "<li> elements must be contained in a <ul> or <ol>",
-          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/listitem?application=playwright",
-          "nodeCount": 2,
+          "help": "<html> element must have a lang attribute",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/html-has-lang?application=playwright",
+          "nodeCount": 1,
           "wcagTags": [
             "wcag2a",
-            "wcag131"
+            "wcag311"
           ],
-          "sample": "<li class=\"nav-item\"><a class=\"nav-link active no-history\" id=\"personal-tab-yu4a00dv_8\" data-toggle=\"tab\" href=\"#personal-yu4a00dv_8\" role=\"tab\" aria-controls=\"personal-yu4a00dv_8\""
+          "sample": "<html style=\"height:100%\">"
         }
       ],
-      "passCount": 31
+      "passCount": 24
     },
     {
       "slug": "access-bank",
       "name": "Access Bank",
       "sector": "banking",
       "url": "https://www.accessbankplc.com",
-      "scannedAt": "2026-12-07T12:49:29.567Z",
+      "scannedAt": "2026-12-08T14:00:30.480Z",
       "score": 0,
       "counts": {
         "critical": 31,
@@ -175,7 +138,7 @@
       "name": "United Bank for Africa",
       "sector": "banking",
       "url": "https://www.ubagroup.com",
-      "scannedAt": "2026-12-07T12:49:37.416Z",
+      "scannedAt": "2026-12-08T14:00:38.193Z",
       "score": 40,
       "counts": {
         "critical": 5,
@@ -229,7 +192,7 @@
       "name": "Zenith Bank",
       "sector": "banking",
       "url": "https://www.zenithbank.com",
-      "scannedAt": "2026-12-07T12:49:46.681Z",
+      "scannedAt": "2026-12-08T14:00:46.726Z",
       "score": 80,
       "counts": {
         "critical": 0,
@@ -248,7 +211,7 @@
             "wcag2aa",
             "wcag143"
           ],
-          "sample": "<div class=\"date\">2026-12-07 12:49:47 UTC</div>"
+          "sample": "<div class=\"date\">2026-12-08 14:00:47 UTC</div>"
         },
         {
           "ruleId": "document-title",
@@ -294,7 +257,7 @@
       "name": "First Bank of Nigeria",
       "sector": "banking",
       "url": "https://www.firstbanknigeria.com",
-      "scannedAt": "2026-12-07T12:49:50.795Z",
+      "scannedAt": "2026-12-08T14:00:50.753Z",
       "score": 0,
       "counts": {
         "critical": 0,
@@ -360,7 +323,7 @@
       "name": "MTN Nigeria",
       "sector": "telecom",
       "url": "https://www.mtn.ng",
-      "scannedAt": "2026-12-07T12:49:58.259Z",
+      "scannedAt": "2026-12-08T14:00:57.699Z",
       "score": 75,
       "counts": {
         "critical": 0,
@@ -401,7 +364,7 @@
       "name": "Airtel Nigeria",
       "sector": "telecom",
       "url": "https://www.airtel.com.ng",
-      "scannedAt": "2026-12-07T12:50:08.097Z",
+      "scannedAt": "2026-12-08T14:01:06.496Z",
       "score": 98,
       "counts": {
         "critical": 0,
@@ -430,7 +393,7 @@
       "name": "Globacom",
       "sector": "telecom",
       "url": "https://www.gloworld.com",
-      "scannedAt": "2026-12-07T12:50:13.669Z",
+      "scannedAt": "2026-12-08T14:01:12.460Z",
       "score": 15,
       "counts": {
         "critical": 2,
@@ -495,7 +458,7 @@
       "name": "National Identity Management Commission",
       "sector": "government",
       "url": "https://nimc.gov.ng",
-      "scannedAt": "2026-12-07T12:50:23.558Z",
+      "scannedAt": "2026-12-08T14:01:21.579Z",
       "score": 0,
       "counts": {
         "critical": 7,
@@ -572,24 +535,60 @@
       "name": "Joint Admissions and Matriculation Board",
       "sector": "government",
       "url": "https://www.jamb.gov.ng",
-      "scannedAt": "2026-12-07T12:50:31.366Z",
-      "score": null,
+      "scannedAt": "2026-12-08T14:01:28.517Z",
+      "score": 0,
       "counts": {
-        "critical": 0,
-        "serious": 0,
+        "critical": 2,
+        "serious": 36,
         "moderate": 0,
         "minor": 0
       },
-      "violations": [],
-      "passCount": 0,
-      "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.jamb.gov.ng/\", waiting until \"domcontentloaded\"\n"
+      "violations": [
+        {
+          "ruleId": "button-name",
+          "impact": "critical",
+          "help": "Buttons must have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/button-name?application=playwright",
+          "nodeCount": 2,
+          "wcagTags": [
+            "wcag2a",
+            "wcag412"
+          ],
+          "sample": "<button class=\"carousel-control-prev\" type=\"button\" data-bs-target=\"#heroCarousel\" data-bs-slide=\"prev\">\n                <span class=\"carousel-control-prev-icon\"></span>\n          "
+        },
+        {
+          "ruleId": "target-size",
+          "impact": "serious",
+          "help": "All touch targets must be 24px large, or leave sufficient space",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/target-size?application=playwright",
+          "nodeCount": 26,
+          "wcagTags": [
+            "wcag22aa",
+            "wcag258"
+          ],
+          "sample": "<span class=\"swiper-pagination-bullet swiper-pagination-bullet-active\" tabindex=\"0\" role=\"button\" aria-label=\"Go to slide 1\" aria-current=\"true\"></span>"
+        },
+        {
+          "ruleId": "color-contrast",
+          "impact": "serious",
+          "help": "Elements must meet minimum color contrast ratio thresholds",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/color-contrast?application=playwright",
+          "nodeCount": 10,
+          "wcagTags": [
+            "wcag2aa",
+            "wcag143"
+          ],
+          "sample": "<span class=\"hx-eyebrow\">Stay informed</span>"
+        }
+      ],
+      "passCount": 30
     },
     {
       "slug": "firs",
       "name": "Federal Inland Revenue Service",
       "sector": "government",
       "url": "https://www.firs.gov.ng",
-      "scannedAt": "2026-12-07T12:51:16.422Z",
+      "scannedAt": "2026-12-08T14:01:52.175Z",
       "score": null,
       "counts": {
         "critical": 0,
@@ -606,7 +605,7 @@
       "name": "Nigerian Communications Commission",
       "sector": "government",
       "url": "https://www.ncc.gov.ng",
-      "scannedAt": "2026-12-07T12:52:01.490Z",
+      "scannedAt": "2026-12-08T14:02:37.235Z",
       "score": 0,
       "counts": {
         "critical": 18,
@@ -625,7 +624,7 @@
             "wcag2a",
             "wcag111"
           ],
-          "sample": "<img src=\"https://www.ncc.gov.ng/sites/default/files/Frame%20288-hover.png?t=1796647925136\">"
+          "sample": "<img src=\"https://www.ncc.gov.ng/sites/default/files/Frame%20288-hover.png?t=1796738560255\">"
         },
         {
           "ruleId": "aria-allowed-attr",
