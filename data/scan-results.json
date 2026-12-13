@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T17:51:36.789Z",
+  "generatedAt": "2026-12-13T17:09:59.184Z",
   "engine": "axe-core 4.10 via @axe-core/playwright",
   "results": [
     {
@@ -7,7 +7,7 @@
       "name": "Guaranty Trust Bank",
       "sector": "banking",
       "url": "https://www.gtbank.com",
-      "scannedAt": "2026-12-12T17:48:53.692Z",
+      "scannedAt": "2026-12-13T17:07:17.563Z",
       "score": 85,
       "counts": {
         "critical": 0,
@@ -60,7 +60,7 @@
       "name": "Access Bank",
       "sector": "banking",
       "url": "https://www.accessbankplc.com",
-      "scannedAt": "2026-12-12T17:48:57.740Z",
+      "scannedAt": "2026-12-13T17:07:21.243Z",
       "score": 0,
       "counts": {
         "critical": 31,
@@ -138,7 +138,7 @@
       "name": "United Bank for Africa",
       "sector": "banking",
       "url": "https://www.ubagroup.com",
-      "scannedAt": "2026-12-12T17:49:05.804Z",
+      "scannedAt": "2026-12-13T17:07:27.727Z",
       "score": 40,
       "counts": {
         "critical": 5,
@@ -185,14 +185,14 @@
           "sample": "<a href=\"https://www.ubagroup.com\">\n\t\t\t<img width=\"181\" height=\"100\" src=\"https://www.ubagroup.com/wp-content/uploads/2022/03/UBA-Logo.webp\" class=\"attachment-full size-full wp-ima"
         }
       ],
-      "passCount": 31
+      "passCount": 32
     },
     {
       "slug": "zenith-bank",
       "name": "Zenith Bank",
       "sector": "banking",
       "url": "https://www.zenithbank.com",
-      "scannedAt": "2026-12-12T17:49:15.500Z",
+      "scannedAt": "2026-12-13T17:07:35.416Z",
       "score": 80,
       "counts": {
         "critical": 0,
@@ -211,7 +211,7 @@
             "wcag2aa",
             "wcag143"
           ],
-          "sample": "<div class=\"date\">2026-12-12 17:49:18 UTC</div>"
+          "sample": "<div class=\"date\">2026-12-13 17:07:35 UTC</div>"
         },
         {
           "ruleId": "document-title",
@@ -257,7 +257,7 @@
       "name": "First Bank of Nigeria",
       "sector": "banking",
       "url": "https://www.firstbanknigeria.com",
-      "scannedAt": "2026-12-12T17:49:21.756Z",
+      "scannedAt": "2026-12-13T17:07:39.130Z",
       "score": 0,
       "counts": {
         "critical": 0,
@@ -323,7 +323,7 @@
       "name": "MTN Nigeria",
       "sector": "telecom",
       "url": "https://www.mtn.ng",
-      "scannedAt": "2026-12-12T17:49:29.180Z",
+      "scannedAt": "2026-12-13T17:07:44.742Z",
       "score": 75,
       "counts": {
         "critical": 0,
@@ -364,7 +364,7 @@
       "name": "Airtel Nigeria",
       "sector": "telecom",
       "url": "https://www.airtel.com.ng",
-      "scannedAt": "2026-12-12T17:49:39.626Z",
+      "scannedAt": "2026-12-13T17:07:52.239Z",
       "score": 98,
       "counts": {
         "critical": 0,
@@ -393,7 +393,7 @@
       "name": "Globacom",
       "sector": "telecom",
       "url": "https://www.gloworld.com",
-      "scannedAt": "2026-12-12T17:49:46.369Z",
+      "scannedAt": "2026-12-13T17:07:58.342Z",
       "score": 45,
       "counts": {
         "critical": 0,
@@ -434,7 +434,7 @@
       "name": "National Identity Management Commission",
       "sector": "government",
       "url": "https://nimc.gov.ng",
-      "scannedAt": "2026-12-12T17:50:13.426Z",
+      "scannedAt": "2026-12-13T17:08:24.350Z",
       "score": 0,
       "counts": {
         "critical": 7,
@@ -511,7 +511,7 @@
       "name": "Joint Admissions and Matriculation Board",
       "sector": "government",
       "url": "https://www.jamb.gov.ng",
-      "scannedAt": "2026-12-12T17:50:20.942Z",
+      "scannedAt": "2026-12-13T17:08:30.285Z",
       "score": 0,
       "counts": {
         "critical": 2,
@@ -564,7 +564,7 @@
       "name": "Federal Inland Revenue Service",
       "sector": "government",
       "url": "https://www.firs.gov.ng",
-      "scannedAt": "2026-12-12T17:50:42.042Z",
+      "scannedAt": "2026-12-13T17:08:44.934Z",
       "score": null,
       "counts": {
         "critical": 0,
@@ -581,11 +581,11 @@
       "name": "Nigerian Communications Commission",
       "sector": "government",
       "url": "https://www.ncc.gov.ng",
-      "scannedAt": "2026-12-12T17:51:27.093Z",
+      "scannedAt": "2026-12-13T17:09:29.984Z",
       "score": 0,
       "counts": {
         "critical": 18,
-        "serious": 47,
+        "serious": 48,
         "moderate": 0,
         "minor": 0
       },
@@ -600,7 +600,7 @@
             "wcag2a",
             "wcag111"
           ],
-          "sample": "<img src=\"https://www.ncc.gov.ng/sites/default/files/Frame%20288-hover.png?t=1797097892553\">"
+          "sample": "<img src=\"https://www.ncc.gov.ng/sites/default/files/Frame%20288-hover.png?t=1797181795261\">"
         },
         {
           "ruleId": "aria-allowed-attr",
@@ -619,13 +619,13 @@
           "impact": "serious",
           "help": "Links must have discernible text",
           "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/link-name?application=playwright",
-          "nodeCount": 39,
+          "nodeCount": 40,
           "wcagTags": [
             "wcag2a",
             "wcag244",
             "wcag412"
           ],
-          "sample": "<a href=\"/media-centre/press-releases\">\n</a>"
+          "sample": "<a href=\"https://uptime.com/statuspage/ncc\" target=\"_blank\" rel=\"noopener noreferrer\"></a>"
         },
         {
           "ruleId": "list",
