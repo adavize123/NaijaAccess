@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T17:09:59.184Z",
+  "generatedAt": "2026-12-14T18:43:18.158Z",
   "engine": "axe-core 4.10 via @axe-core/playwright",
   "results": [
     {
@@ -7,7 +7,7 @@
       "name": "Guaranty Trust Bank",
       "sector": "banking",
       "url": "https://www.gtbank.com",
-      "scannedAt": "2026-12-13T17:07:17.563Z",
+      "scannedAt": "2026-12-14T18:40:41.874Z",
       "score": 85,
       "counts": {
         "critical": 0,
@@ -60,7 +60,7 @@
       "name": "Access Bank",
       "sector": "banking",
       "url": "https://www.accessbankplc.com",
-      "scannedAt": "2026-12-13T17:07:21.243Z",
+      "scannedAt": "2026-12-14T18:40:45.692Z",
       "score": 0,
       "counts": {
         "critical": 31,
@@ -138,7 +138,7 @@
       "name": "United Bank for Africa",
       "sector": "banking",
       "url": "https://www.ubagroup.com",
-      "scannedAt": "2026-12-13T17:07:27.727Z",
+      "scannedAt": "2026-12-14T18:40:52.863Z",
       "score": 40,
       "counts": {
         "critical": 5,
@@ -192,7 +192,7 @@
       "name": "Zenith Bank",
       "sector": "banking",
       "url": "https://www.zenithbank.com",
-      "scannedAt": "2026-12-13T17:07:35.416Z",
+      "scannedAt": "2026-12-14T18:41:02.040Z",
       "score": 80,
       "counts": {
         "critical": 0,
@@ -211,7 +211,7 @@
             "wcag2aa",
             "wcag143"
           ],
-          "sample": "<div class=\"date\">2026-12-13 17:07:35 UTC</div>"
+          "sample": "<div class=\"date\">2026-12-14 18:41:02 UTC</div>"
         },
         {
           "ruleId": "document-title",
@@ -257,7 +257,7 @@
       "name": "First Bank of Nigeria",
       "sector": "banking",
       "url": "https://www.firstbanknigeria.com",
-      "scannedAt": "2026-12-13T17:07:39.130Z",
+      "scannedAt": "2026-12-14T18:41:05.968Z",
       "score": 0,
       "counts": {
         "critical": 0,
@@ -323,7 +323,7 @@
       "name": "MTN Nigeria",
       "sector": "telecom",
       "url": "https://www.mtn.ng",
-      "scannedAt": "2026-12-13T17:07:44.742Z",
+      "scannedAt": "2026-12-14T18:41:13.008Z",
       "score": 75,
       "counts": {
         "critical": 0,
@@ -364,7 +364,7 @@
       "name": "Airtel Nigeria",
       "sector": "telecom",
       "url": "https://www.airtel.com.ng",
-      "scannedAt": "2026-12-13T17:07:52.239Z",
+      "scannedAt": "2026-12-14T18:41:21.243Z",
       "score": 98,
       "counts": {
         "critical": 0,
@@ -393,11 +393,11 @@
       "name": "Globacom",
       "sector": "telecom",
       "url": "https://www.gloworld.com",
-      "scannedAt": "2026-12-13T17:07:58.342Z",
-      "score": 45,
+      "scannedAt": "2026-12-14T18:41:27.322Z",
+      "score": 70,
       "counts": {
         "critical": 0,
-        "serious": 11,
+        "serious": 6,
         "moderate": 0,
         "minor": 0
       },
@@ -407,34 +407,47 @@
           "impact": "serious",
           "help": "Elements must meet minimum color contrast ratio thresholds",
           "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/color-contrast?application=playwright",
-          "nodeCount": 8,
+          "nodeCount": 3,
           "wcagTags": [
             "wcag2aa",
             "wcag143"
           ],
-          "sample": "<h1 class=\"text-center text-primary text-uppercase mb-4\">Quick Services</h1>"
+          "sample": "<a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_522&amp;utm_campaign=www.gloworld.com\" target=\"_blank\" rel=\"noopener noreferrer\">cloudflare.com</a>"
         },
         {
-          "ruleId": "target-size",
+          "ruleId": "link-in-text-block",
           "impact": "serious",
-          "help": "All touch targets must be 24px large, or leave sufficient space",
-          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/target-size?application=playwright",
-          "nodeCount": 3,
+          "help": "Links must be distinguishable without relying on color",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/link-in-text-block?application=playwright",
+          "nodeCount": 2,
           "wcagTags": [
-            "wcag22aa",
-            "wcag258"
+            "wcag2a",
+            "wcag141"
           ],
-          "sample": "<input type=\"tel\" id=\"phone_number\" name=\"phone_number\" placeholder=\"Glo Phone Number\" class=\"form-control form-control-quick-topup\" aria-required=\"true\" aria-invalid=\"false\">"
+          "sample": "<a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_522&amp;utm_campaign=www.gloworld.com\" target=\"_blank\" rel=\"noopener noreferrer\">cloudflare.com</a>"
+        },
+        {
+          "ruleId": "link-name",
+          "impact": "serious",
+          "help": "Links must have discernible text",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/link-name?application=playwright",
+          "nodeCount": 1,
+          "wcagTags": [
+            "wcag2a",
+            "wcag244",
+            "wcag412"
+          ],
+          "sample": "<a href=\"https://www.cloudflare.com/5xx-error-landing?utm_source=errorcode_522&utm_campaign=www.gloworld.com\" target=\"_blank\" rel=\"noopener noreferrer\">"
         }
       ],
-      "passCount": 29
+      "passCount": 11
     },
     {
       "slug": "nimc",
       "name": "National Identity Management Commission",
       "sector": "government",
       "url": "https://nimc.gov.ng",
-      "scannedAt": "2026-12-13T17:08:24.350Z",
+      "scannedAt": "2026-12-14T18:41:50.388Z",
       "score": 0,
       "counts": {
         "critical": 7,
@@ -511,11 +524,11 @@
       "name": "Joint Admissions and Matriculation Board",
       "sector": "government",
       "url": "https://www.jamb.gov.ng",
-      "scannedAt": "2026-12-13T17:08:30.285Z",
+      "scannedAt": "2026-12-14T18:41:58.313Z",
       "score": 0,
       "counts": {
         "critical": 2,
-        "serious": 35,
+        "serious": 38,
         "moderate": 0,
         "minor": 0
       },
@@ -537,7 +550,7 @@
           "impact": "serious",
           "help": "All touch targets must be 24px large, or leave sufficient space",
           "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/target-size?application=playwright",
-          "nodeCount": 24,
+          "nodeCount": 27,
           "wcagTags": [
             "wcag22aa",
             "wcag258"
@@ -564,7 +577,7 @@
       "name": "Federal Inland Revenue Service",
       "sector": "government",
       "url": "https://www.firs.gov.ng",
-      "scannedAt": "2026-12-13T17:08:44.934Z",
+      "scannedAt": "2026-12-14T18:42:23.946Z",
       "score": null,
       "counts": {
         "critical": 0,
@@ -581,11 +594,11 @@
       "name": "Nigerian Communications Commission",
       "sector": "government",
       "url": "https://www.ncc.gov.ng",
-      "scannedAt": "2026-12-13T17:09:29.984Z",
+      "scannedAt": "2026-12-14T18:43:09.010Z",
       "score": 0,
       "counts": {
         "critical": 18,
-        "serious": 48,
+        "serious": 47,
         "moderate": 0,
         "minor": 0
       },
@@ -600,7 +613,7 @@
             "wcag2a",
             "wcag111"
           ],
-          "sample": "<img src=\"https://www.ncc.gov.ng/sites/default/files/Frame%20288-hover.png?t=1797181795261\">"
+          "sample": "<img src=\"https://www.ncc.gov.ng/sites/default/files/Frame%20288-hover.png?t=1797273794176\">"
         },
         {
           "ruleId": "aria-allowed-attr",
@@ -619,13 +632,13 @@
           "impact": "serious",
           "help": "Links must have discernible text",
           "helpUrl": "https://dequeuniversity.com/rules/axe/4.12/link-name?application=playwright",
-          "nodeCount": 40,
+          "nodeCount": 39,
           "wcagTags": [
             "wcag2a",
             "wcag244",
             "wcag412"
           ],
-          "sample": "<a href=\"https://uptime.com/statuspage/ncc\" target=\"_blank\" rel=\"noopener noreferrer\"></a>"
+          "sample": "<a href=\"/media-centre/press-releases\">\n</a>"
         },
         {
           "ruleId": "list",
