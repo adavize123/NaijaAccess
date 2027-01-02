@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:48:21.663Z",
+  "generatedAt": "2027-01-02T10:00:49.044Z",
   "engine": "axe-core 4.10 via @axe-core/playwright",
   "results": [
     {
@@ -7,7 +7,7 @@
       "name": "Guaranty Trust Bank",
       "sector": "banking",
       "url": "https://www.gtbank.com",
-      "scannedAt": "2027-01-01T10:46:11.502Z",
+      "scannedAt": "2027-01-02T09:58:33.900Z",
       "score": 85,
       "counts": {
         "critical": 0,
@@ -60,7 +60,7 @@
       "name": "Access Bank",
       "sector": "banking",
       "url": "https://www.accessbankplc.com",
-      "scannedAt": "2027-01-01T10:46:15.312Z",
+      "scannedAt": "2027-01-02T09:58:37.794Z",
       "score": 0,
       "counts": {
         "critical": 31,
@@ -138,7 +138,7 @@
       "name": "United Bank for Africa",
       "sector": "banking",
       "url": "https://www.ubagroup.com",
-      "scannedAt": "2027-01-01T10:46:21.787Z",
+      "scannedAt": "2027-01-02T09:58:44.716Z",
       "score": 40,
       "counts": {
         "critical": 5,
@@ -192,7 +192,7 @@
       "name": "Zenith Bank",
       "sector": "banking",
       "url": "https://www.zenithbank.com",
-      "scannedAt": "2027-01-01T10:46:29.056Z",
+      "scannedAt": "2027-01-02T09:58:52.346Z",
       "score": 80,
       "counts": {
         "critical": 0,
@@ -211,7 +211,7 @@
             "wcag2aa",
             "wcag143"
           ],
-          "sample": "<div class=\"date\">2027-01-01 10:46:29 UTC</div>"
+          "sample": "<div class=\"date\">2027-01-02 09:58:52 UTC</div>"
         },
         {
           "ruleId": "document-title",
@@ -257,7 +257,7 @@
       "name": "First Bank of Nigeria",
       "sector": "banking",
       "url": "https://www.firstbanknigeria.com",
-      "scannedAt": "2027-01-01T10:46:32.917Z",
+      "scannedAt": "2027-01-02T09:58:56.301Z",
       "score": 0,
       "counts": {
         "critical": 0,
@@ -323,7 +323,7 @@
       "name": "MTN Nigeria",
       "sector": "telecom",
       "url": "https://www.mtn.ng",
-      "scannedAt": "2027-01-01T10:46:42.986Z",
+      "scannedAt": "2027-01-02T09:59:05.302Z",
       "score": 75,
       "counts": {
         "critical": 0,
@@ -364,7 +364,7 @@
       "name": "Airtel Nigeria",
       "sector": "telecom",
       "url": "https://www.airtel.com.ng",
-      "scannedAt": "2027-01-01T10:46:50.214Z",
+      "scannedAt": "2027-01-02T09:59:13.317Z",
       "score": 98,
       "counts": {
         "critical": 0,
@@ -393,7 +393,7 @@
       "name": "Globacom",
       "sector": "telecom",
       "url": "https://www.gloworld.com",
-      "scannedAt": "2027-01-01T10:46:56.469Z",
+      "scannedAt": "2027-01-02T09:59:19.163Z",
       "score": 15,
       "counts": {
         "critical": 2,
@@ -458,7 +458,7 @@
       "name": "National Identity Management Commission",
       "sector": "government",
       "url": "https://nimc.gov.ng",
-      "scannedAt": "2027-01-01T10:47:04.767Z",
+      "scannedAt": "2027-01-02T09:59:27.831Z",
       "score": 0,
       "counts": {
         "critical": 7,
@@ -535,7 +535,7 @@
       "name": "Joint Admissions and Matriculation Board",
       "sector": "government",
       "url": "https://www.jamb.gov.ng",
-      "scannedAt": "2027-01-01T10:47:11.489Z",
+      "scannedAt": "2027-01-02T09:59:35.342Z",
       "score": 0,
       "counts": {
         "critical": 2,
@@ -588,7 +588,7 @@
       "name": "Federal Inland Revenue Service",
       "sector": "government",
       "url": "https://www.firs.gov.ng",
-      "scannedAt": "2027-01-01T10:47:29.469Z",
+      "scannedAt": "2027-01-02T09:59:57.010Z",
       "score": null,
       "counts": {
         "critical": 0,
@@ -605,7 +605,7 @@
       "name": "Nigerian Communications Commission",
       "sector": "government",
       "url": "https://www.ncc.gov.ng",
-      "scannedAt": "2027-01-01T10:48:14.524Z",
+      "scannedAt": "2027-01-02T10:00:42.060Z",
       "score": 0,
       "counts": {
         "critical": 18,
@@ -624,7 +624,7 @@
             "wcag2a",
             "wcag111"
           ],
-          "sample": "<img src=\"https://www.ncc.gov.ng/sites/default/files/Frame%20288-hover.png?t=1798800497610\">"
+          "sample": "<img src=\"https://www.ncc.gov.ng/sites/default/files/Frame%20288-hover.png?t=1798884044994\">"
         },
         {
           "ruleId": "aria-allowed-attr",
